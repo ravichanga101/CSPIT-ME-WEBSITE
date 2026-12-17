@@ -236,12 +236,6 @@ export default function AboutPage() {
                               Advanced Manufacturing Technology
                             </span>
                           </div>
-                          <div className="flex items-start gap-3 p-3 rounded-lg border border-gray-200 hover:border-[#0066A1] hover:bg-[#0066A1]/5 transition-all duration-300">
-                            <div className="w-1.5 h-1.5 bg-[#0066A1] rounded-full mt-2 flex-shrink-0"></div>
-                            <span className="text-sm font-medium text-gray-800">
-                              Thermal Engineering
-                            </span>
-                          </div>
                         </div>
                       </div>
                     </div>
